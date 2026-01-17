@@ -16,7 +16,7 @@
 
 - 🌱 Currently learning **Competitive Programming (CP)**  
 - 🔭 Working on **CP and Web Development**  
-- 💬 Ask me about **C, C++, Python & JavaScript**  
+- 💬 Ask me about **C, C++, Python, HTML, CSS & JavaScript**  
 - 📫 Reach me: **sayandevnath18@gmail.com**  
 - ⚡ Fun fact: *I debug faster at midnight than in the morning 🌙*  
 
